@@ -41,9 +41,9 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": true,
+    "disabled": true,
     "circle-walk": {
-      "enabled": true,
+      "disabled": true,
       "radius": 4,
       "speed": 3000
     },
